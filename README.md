@@ -35,3 +35,4 @@ These tools help bring the Dogsheep philosophy to life.
 * **[pinboard-to-sqlite](https://github.com/jacobian/pinboard-to-sqlite)** by Jacob Kaplan-Moss saves your bookmarks from [Pinboard](https://pinboard.in/).
 * **[todoist-to-sqlite](https://github.com/bcongdon/todoist-to-sqlite)** by Ben Congdon saves your tasks and projects from [Todoist](https://todoist.com/).
 * **[parkrun-to-sqlite](https://github.com/mrw34/parkrun-to-sqlite)** by Mark Woodbridge imports your [parkruns](https://www.parkrun.com).
+* **[claude-code-to-sqlite](https://github.com/hockinghills/claude-code-to-sqlite)** by hockinghills imports your [Claude Code](https://claude.ai/claude-code) session transcripts and claude.ai web exports.
